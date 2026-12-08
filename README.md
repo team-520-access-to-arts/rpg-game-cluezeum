@@ -71,3 +71,14 @@ Select **The Sky Archive** on the home screen to play seven works from *Chasing 
 The chapter is a virtual companion. All seven works appear in the exhibition object list, but four individual records say “Not on view”; the interface reports this discrepancy and does not promise a physical walking route. See [Met sources and image provenance](docs/met-sources.md). Existing Van Gogh saves remain readable; changing chapters asks before replacing the current adventure.
 
 If Playwright's bundled Chromium is unavailable and Google Chrome is already installed, run `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e`. Otherwise use the browser installation command above.
+
+## License and image rights
+
+Cluezeum is a non-commercial educational project. Its code and original writing are released under the [MIT License](LICENSE).
+
+The artwork images in `public/art/` are **not** covered by that license:
+
+- **The Met (Sky Archive):** public domain images released under the Met's Open Access policy (CC0).
+- **MoMA (Van Gogh Chapter):** the works are public domain, but the images are MoMA reproductions. This project uses them for non-commercial education with credit. Other uses need MoMA's permission.
+
+See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) for full credits, each image's source, and the third-party software and fonts. This project is not affiliated with MoMA or The Met.
