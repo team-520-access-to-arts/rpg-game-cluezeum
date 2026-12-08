@@ -33,8 +33,10 @@ const momaArtworks: Record<MomaArtworkId, Artwork> = {
   gachet: { title:'Portrait of Dr. Gachet', date:'1890', medium:'Etching', source:'https://www.moma.org/collection/works/71621', status:'Collection work · Not on view', credit:'Gift of Abby Aldrich Rockefeller', alt:'An etched portrait of a man holding a pipe near his face; fine lines model his hair, hand, and jacket.', detail:'The full title is Portrait of Dr. Gachet (Man with a Pipe). This work is an etching.', theme:'form' },
 };
 export type { Mission } from './mission-copy';
-export const momaMissions = missionsByRole('van-gogh-missions.yaml', vanGoghCopy, roleIds, artworkIds);
-export const metMissions = missionsByArtwork('sky-archive-missions.yaml', skyArchiveCopy, roleIds, metArtworkIds);
+// The copy files call the Messenger role "messenger"; its game ID stays "roulin" so existing saves load.
+const copyRoleKeys = { roulin: 'messenger' } as const;
+export const momaMissions = missionsByRole('van-gogh-missions.yaml', vanGoghCopy, roleIds, artworkIds, copyRoleKeys);
+export const metMissions = missionsByArtwork('sky-archive-missions.yaml', skyArchiveCopy, roleIds, metArtworkIds, copyRoleKeys);
 export const imageUrl = (id: ArtworkId) => `${import.meta.env.BASE_URL}art/${id}.jpg`;
 
 export const allArtworkIds: ArtworkId[] = [...artworkIds,...metArtworkIds];

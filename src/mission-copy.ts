@@ -34,32 +34,38 @@ const readMission = (file: string, path: string, entry: Entry, prompt: string): 
   };
 };
 
+/** How a role is named in the copy files when that differs from its game ID (kept stable for saved games). */
+export type RoleKeys<R extends string> = Partial<Record<R, string>>;
+
 /** One complete mission per role and artwork: `role → artwork → fields` (fields include `prompt`). */
-export function missionsByRole<R extends string, A extends string>(file: string, data: unknown, roles: readonly R[], artworks: readonly A[]): Record<R, Record<A, Mission>> {
+export function missionsByRole<R extends string, A extends string>(file: string, data: unknown, roles: readonly R[], artworks: readonly A[], roleKeys: RoleKeys<R> = {}): Record<R, Record<A, Mission>> {
   const root = asMap(file, '(top level)', data);
-  onlyKeys(file, '(top level)', root, roles);
+  const key = (role: R) => roleKeys[role] ?? role;
+  onlyKeys(file, '(top level)', root, roles.map(key));
   return Object.fromEntries(roles.map(role => {
-    const group = asMap(file, role, root[role]);
-    onlyKeys(file, role, group, artworks);
+    const group = asMap(file, key(role), root[key(role)]);
+    onlyKeys(file, key(role), group, artworks);
     return [role, Object.fromEntries(artworks.map(id => {
-      const entry = asMap(file, `${role}.${id}`, group[id]);
-      onlyKeys(file, `${role}.${id}`, entry, ['prompt', ...sharedFields]);
-      return [id, readMission(file, `${role}.${id}`, entry, text(file, `${role}.${id}.prompt`, entry.prompt))];
+      const path = `${key(role)}.${id}`;
+      const entry = asMap(file, path, group[id]);
+      onlyKeys(file, path, entry, ['prompt', ...sharedFields]);
+      return [id, readMission(file, path, entry, text(file, `${path}.prompt`, entry.prompt))];
     }))];
   })) as Record<R, Record<A, Mission>>;
 }
 
 /** One shared observation per artwork with a role-specific prompt: `artwork → fields + prompts.role`. */
-export function missionsByArtwork<R extends string, A extends string>(file: string, data: unknown, roles: readonly R[], artworks: readonly A[]): Record<R, Record<A, Mission>> {
+export function missionsByArtwork<R extends string, A extends string>(file: string, data: unknown, roles: readonly R[], artworks: readonly A[], roleKeys: RoleKeys<R> = {}): Record<R, Record<A, Mission>> {
   const root = asMap(file, '(top level)', data);
+  const key = (role: R) => roleKeys[role] ?? role;
   onlyKeys(file, '(top level)', root, artworks);
   const entries = artworks.map(id => {
     const entry = asMap(file, id, root[id]);
     onlyKeys(file, id, entry, ['prompts', ...sharedFields]);
     const prompts = asMap(file, `${id}.prompts`, entry.prompts);
-    onlyKeys(file, `${id}.prompts`, prompts, roles);
+    onlyKeys(file, `${id}.prompts`, prompts, roles.map(key));
     return { id, entry, prompts };
   });
   return Object.fromEntries(roles.map(role => [role, Object.fromEntries(entries.map(({ id, entry, prompts }) =>
-    [id, readMission(file, id, entry, text(file, `${id}.prompts.${role}`, prompts[role]))]))])) as Record<R, Record<A, Mission>>;
+    [id, readMission(file, id, entry, text(file, `${id}.prompts.${key(role)}`, prompts[key(role)]))]))])) as Record<R, Record<A, Mission>>;
 }

@@ -12,7 +12,8 @@
 #   clue         short name of the clue saved to the field journal
 #   explanation  shown after a correct answer
 #
-# Keep the role and artwork keys (detective, starry, …) unchanged: the game uses them.
+# Keep the role keys (detective, collector, artist, messenger) and artwork keys (starry, …)
+# unchanged: the game uses them. Under each role, "roulin" is the Portrait of Joseph Roulin.
 
 # ── The Detective ──
 detective:
@@ -216,7 +217,7 @@ artist:
     clue: Density makes tone
     explanation: More closely spaced lines make darker areas. You can experiment with this in your own drawing using a single pencil.
 # ── The Messenger ──
-roulin:
+messenger:
   # The Starry Night
   starry:
     title: A postcard of a place

@@ -33,7 +33,7 @@ The checks find missing or empty fields, misspelled field names, a role or artwo
 
 ## Keep in mind
 
-- **Keys are IDs.** Leave role keys (`detective`, `collector`, `artist`, `roulin`) and artwork keys (`starry`, `met-dawn`, …) unchanged. The comment above each artwork gives its title.
+- **Keys are IDs.** Leave role keys (`detective`, `collector`, `artist`, `messenger`) and artwork keys (`starry`, `met-dawn`, …) unchanged. In the Van Gogh file, `roulin` under a role is the *Portrait of Joseph Roulin* artwork, not the Messenger. The comment above each artwork gives its title.
 - **Saved games store option positions.** Rewording is always safe. Moving the correct answer to a different position makes in-progress saves unreadable, so those players start over after a notice.
 - **Accuracy.** Questions should be about details players can see or about the museum record. Check changes against [docs/met-sources.md](../docs/met-sources.md) and [docs/asset-sources.md](../docs/asset-sources.md).
 - **Tests use some text.** The browser tests in `tests/` search for a few strings, such as the heading "The cypress clue" and the hint "Start at the bottom-left". Update them if you change those strings.
