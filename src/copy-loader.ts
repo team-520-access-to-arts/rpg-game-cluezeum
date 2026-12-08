@@ -64,3 +64,29 @@ export function missionsByArtwork<R extends string, A extends string>(file: stri
   return Object.fromEntries(roles.map(role => [role, Object.fromEntries(entries.map(({ id, entry, prompts }) =>
     [id, readMission(file, id, entry, text(file, `${id}.prompts.${role}`, prompts[role]))]))])) as Record<R, Record<A, Mission>>;
 }
+
+export interface Ending { title: string; text: string }
+export interface Role { name: string; label: string; subtitle: string; story: string; endings: Record<'form' | 'people', Ending> }
+
+/** Role intros and endings: `role → name, label, subtitle, story, endings.form/people.title/text`. */
+export function rolesFromCopy<R extends string>(file: string, data: unknown, roles: readonly R[]): Record<R, Role> {
+  const root = asMap(file, '(top level)', data);
+  onlyKeys(file, '(top level)', root, roles);
+  return Object.fromEntries(roles.map(role => {
+    const entry = asMap(file, role, root[role]);
+    onlyKeys(file, role, entry, ['name', 'label', 'subtitle', 'story', 'endings']);
+    const endings = asMap(file, `${role}.endings`, entry.endings);
+    onlyKeys(file, `${role}.endings`, endings, ['form', 'people']);
+    const ending = (theme: 'form' | 'people'): Ending => {
+      const path = `${role}.endings.${theme}`;
+      const e = asMap(file, path, endings[theme]);
+      onlyKeys(file, path, e, ['title', 'text']);
+      return { title: text(file, `${path}.title`, e.title), text: text(file, `${path}.text`, e.text) };
+    };
+    return [role, {
+      name: text(file, `${role}.name`, entry.name), label: text(file, `${role}.label`, entry.label),
+      subtitle: text(file, `${role}.subtitle`, entry.subtitle), story: text(file, `${role}.story`, entry.story),
+      endings: { form: ending('form'), people: ending('people') },
+    }];
+  })) as Record<R, Role>;
+}

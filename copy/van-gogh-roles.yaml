@@ -1,0 +1,68 @@
+# The Van Gogh Chapter — role introductions and endings
+#
+# Edit the text here and save: the app picks up changes automatically (see copy/README.md).
+#
+#   name      full role name, used in the field journal and ending screen ("The Detective")
+#   label     short name on the role card and its button ("Detective")
+#   subtitle  one-line tagline on the role card
+#   story     introduction shown once the role is selected
+#   endings   two endings per role, each with a title and text:
+#     form    for players whose route choices follow the works' lines, movement and making
+#     people  for players whose route choices follow people and gatherings
+#             Players make two route choices. If they point different ways, the second decides.
+#
+# Keep the role keys (detective, collector, artist, messenger) and the ending keys
+# (form, people) unchanged: the game uses them.
+
+# ── The Detective ──
+detective:
+  name: The Detective
+  label: Detective
+  subtitle: Look closer. Connect the clues.
+  story: A curator has left five works and an unfinished exhibition title. Follow the details to discover the thread that connects them.
+  endings:
+    form:
+      title: Pattern Finder
+      text: "Your case is built on what repeats: rising shapes, curling lines, and light against dark. You name your exhibition “A World in Motion.” The evidence was in plain sight; looking closely made it a story."
+    people:
+      title: Keeper of Human Stories
+      text: Your trail leads from a quiet village to the people who give a place its meaning. You name your exhibition “The Lives Between the Lines.” Your strongest clue is a connection, not a culprit.
+# ── The Collector ──
+collector:
+  name: The Collector
+  label: Collector
+  subtitle: Five works. One point of view.
+  story: You have five spaces in an imaginary exhibition. Collect visual connections, then decide what kind of collection you want to share.
+  endings:
+    form:
+      title: Cabinet of Movement
+      text: You arrange your virtual collection by visual rhythm. Branches answer curls, etched lines answer brushstrokes, and light gathers the eye. Your collection invites visitors to follow a line from one work to another.
+    people:
+      title: Cabinet of Connection
+      text: "You arrange your virtual collection around everyday company: a village, a meal, a familiar face. Your exhibition makes room for small human gestures alongside the great night sky."
+# ── The Artist ──
+artist:
+  name: The Artist
+  label: Artist
+  subtitle: See the world in a new way.
+  story: Fill an imaginary sketchbook with five ways of seeing. Borrow an idea from each work—not the image itself—and choose what your own next work will explore.
+  endings:
+    form:
+      title: Rhythm Maker
+      text: "Your sketchbook is full of energetic marks: curved paths, crossing lines, and bright shapes against dark ones. Your next drawing begins with a rhythm. Find something ordinary nearby and draw the movement you see in it."
+    people:
+      title: Story Painter
+      text: "Your sketchbook follows the human presence in a scene: a roof, a shared table, a hand near a face. Your next drawing begins with a gesture. What small detail would help someone feel the story without words?"
+# ── The Messenger ──
+messenger:
+  name: The Messenger
+  label: Historical figure
+  subtitle: Walk an imagined trail as Roulin.
+  story: Take an imagined role inspired by Joseph Roulin, Van Gogh’s friend and a postal employee. Gather five visual postcards for a visitor. This adventure is fiction, not Roulin’s testimony.
+  endings:
+    form:
+      title: Messenger of Places
+      text: "Your imaginary postcards carry the movement of places: a night sky, a grove, and the marks that bring a scene to life. Your message to the next visitor is simple: slow down, and follow where the lines lead."
+    people:
+      title: Messenger of People
+      text: "Your imaginary postcards carry moments of company and attention. A portrait and a shared table become invitations to notice other people. Your message to the next visitor: a small gesture can tell a large story."
