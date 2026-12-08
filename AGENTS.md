@@ -57,13 +57,22 @@ The app is served under the base path `/rpg-game-cluezeum/`, set in `vite.config
 
 ## Working rules
 
-1. **Branch and PR.** Never commit to `main`: every push to `main` deploys to GitHub Pages. Create a branch, commit in logical stages, push, and open a PR only when the user asks.
-2. **Verify before claiming done.** Run `npm test` and `npm run build`. If you touched UI, layout, copy or routes, also run `npm run test:e2e`. Report the actual results. If a check couldn't run, say so and why.
-3. **Prove migrations.** When moving or restructuring content, snapshot the data before the change, for example by dumping `missions` or `artworks` to JSON in a temporary test, and compare after. Delete the temporary test.
-4. **Match the code style.** The source is deliberately compact, with dense single-line JSX and expressions. Follow the surrounding style. Don't reformat files you aren't changing. TypeScript runs in `strict` mode, so don't use `any` in app code.
-5. **No new runtime dependencies** without asking. Build-time tools are acceptable when justified. Nothing may call external services at runtime. The only exception is the Google Fonts stylesheet already in `src/styles.css`.
-6. **Respect the user's working tree.** If a file has uncommitted changes you didn't make, don't overwrite, commit or discard them. Ask first.
-7. **Keep docs in sync.** When behaviour, structure or commands change, update `README.md`, `copy/README.md` and this file. Record provenance in `docs/` when artwork facts or images change.
+1. **Branch and PR.** Never commit to `main`: every push to `main` deploys to GitHub Pages. Create a branch, commit as described in rule 2, push, and open a PR only when the user asks.
+2. **Split changes into logical commits that are easy to review.** A reviewer should be able to read each commit on its own and see one purpose.
+   - **One purpose per commit.** Keep these apart: renames and file moves, refactors that don't change behaviour, behaviour changes, copy edits in `copy/`, dependency changes, and docs. Never mix in an unrelated fix. Put it in its own commit, or mention it to the user.
+   - **Mechanical changes first.** Land a rename or move by itself, so its diff is easy to check, then make changes on top of it.
+   - **Every commit works.** Each one must pass `npx tsc -b` and `npm test` on its own. Never leave the branch broken between commits.
+   - **Tests travel with code.** Put tests in the same commit as the behaviour they cover. Doc updates go with the change, or in a final docs commit.
+   - **Stage files by name** (`git add <paths>`), and check `git status` before each commit, so nothing unrelated slips in.
+   - **Write useful messages.** Use an imperative subject of 72 characters or fewer that says what changed. The body says why, and calls out effects a reviewer could miss: broken saves, changed asserted strings, rights or license changes, new dependencies.
+   - **Tidy before pushing, not after.** Fold "fix typo" and "oops" commits into the commit they fix before the first push. Once a branch is pushed, add new commits instead of rewriting history.
+   - **Keep PRs small.** If a request covers several independent changes, suggest separate PRs.
+3. **Verify before claiming done.** Run `npm test` and `npm run build`. If you touched UI, layout, copy or routes, also run `npm run test:e2e`. Report the actual results. If a check couldn't run, say so and why.
+4. **Prove migrations.** When moving or restructuring content, snapshot the data before the change, for example by dumping `missions` or `artworks` to JSON in a temporary test, and compare after. Delete the temporary test.
+5. **Match the code style.** The source is deliberately compact, with dense single-line JSX and expressions. Follow the surrounding style. Don't reformat files you aren't changing. TypeScript runs in `strict` mode, so don't use `any` in app code.
+6. **No new runtime dependencies** without asking. Build-time tools are acceptable when justified. Nothing may call external services at runtime. The only exception is the Google Fonts stylesheet already in `src/styles.css`.
+7. **Respect the user's working tree.** If a file has uncommitted changes you didn't make, don't overwrite, commit or discard them. Ask first.
+8. **Keep docs in sync.** When behaviour, structure or commands change, update `README.md`, `copy/README.md` and this file. Record provenance in `docs/` when artwork facts or images change.
 
 ## Content and rights
 
