@@ -7,6 +7,7 @@
 #   prompt       what the player is asked to look for when they reach the artwork
 #   question     the question itself
 #   options      exactly three answers, shown in this order on the device buttons
+#                (a definition in brackets at the end is left off the button label)
 #   answer       the correct option, copied word for word from the options list
 #   hint         read out or shown when the player asks for help
 #   clue         short name of the clue saved to the field journal
@@ -157,13 +158,13 @@ artist:
     prompt: Begin your sketchbook without a pencil. Follow the movement of the paint across the middle of the sky.
     question: Which kind of mark dominates that movement?
     options:
-      - Straight grid lines
-      - Curving, swirling bands
-      - Perfect square tiles
-    answer: Curving, swirling bands
+      - Pointillism (tiny dots of pure color)
+      - Curving, swirling bands of brushstrokes
+      - Flat color fields (no visible brushstrokes)
+    answer: Curving, swirling bands of brushstrokes
     hint: Follow the large pale-blue curl across the center.
     clue: A line can move
-    explanation: Curved bands carry the eye through the sky. Try remembering their movement rather than copying every star.
+    explanation: The sky is built from curving bands of directional brushstrokes. Repeated marks that lead the eye along a path create visual rhythm, so the paint itself seems to move. The upright cypress cuts across those curves and adds contrast. Try sketching only the direction of the strokes, not every star.
   # The Olive Trees
   olive:
     title: From sky to ground
@@ -171,51 +172,51 @@ artist:
     question: Which description fits the central trunks?
     options:
       - Bent and branching
-      - Perfect rectangles
-      - Smooth circles without branches
+      - Straight and upright, like columns
+      - Thin, smooth and unbranched
     answer: Bent and branching
     hint: Follow a trunk from the ground to its first split.
     clue: A branching gesture
-    explanation: The trunks bend and branch. A few directional marks could suggest this movement in a sketch.
+    explanation: The trunks bend and divide as they rise. Artists start a sketch like this with gesture lines (quick, flowing strokes that capture how a form moves) before adding any detail. The curving trunks also echo the curling cloud above, and repeating a shape across a picture ties its parts together.
   # Portrait of Joseph Roulin
   roulin:
     title: Echo a curve
     prompt: Look for a repeated gesture across the portrait. Compare the beard with the plants behind it.
     question: What shape appears in both?
     options:
-      - Square grids
-      - Pointed roof triangles
+      - Zigzags (sharp, angled lines)
+      - Straight, parallel stripes
       - Curves and curls
     answer: Curves and curls
     hint: Look at the ends of the beard, then at the stems beside the face.
     clue: A repeated gesture
-    explanation: Curves appear in the beard and the floral background. Repetition can help separate parts of a picture feel connected.
+    explanation: Curling lines appear in both the beard and the floral background. A motif (a shape or pattern used again and again) repeated across a picture creates unity, so separate parts feel connected. Because the background is a flat pattern rather than a room, it can also bring the figure forward.
   # The Potato Eaters
   potato:
     title: Place the viewer
     prompt: Study the figure closest to you. Their position changes how you enter this scene.
     question: Which way does that foreground figure face?
     options:
-      - Straight toward us
-      - Away from us
-      - Up toward the lamp
-    answer: Away from us
+      - Toward us, meeting our gaze
+      - Away from us, back turned
+      - Sideways, in profile (seen from the side)
+    answer: Away from us, back turned
     hint: Find the dark head and shoulders near the bottom center.
     clue: A place at the table
-    explanation: The nearest figure faces away. That placement can make the viewer feel close to the gathering; that feeling is an interpretation.
+    explanation: The nearest figure faces away. A foreground figure like this is called a repoussoir (French for "to push back"). It frames the scene and leads the eye past it into the picture. It can also make the viewer feel seated at the table, although that feeling is an interpretation.
   # Portrait of Dr. Gachet
   gachet:
     title: Shade without color
     prompt: Add a printmaking lesson to your sketchbook. Compare the pale face with the dark jacket.
     question: How is the jacket made darker?
     options:
-      - With denser lines
-      - With blue coloring
-      - By removing all marks
-    answer: With denser lines
+      - Cross-hatching (layers of crossing lines)
+      - Stippling (clusters of tiny dots)
+      - Scribble shading (loose, tangled loops)
+    answer: Cross-hatching (layers of crossing lines)
     hint: Look where several sets of fine lines cross on the shoulder.
     clue: Density makes tone
-    explanation: More closely spaced lines make darker areas. You can experiment with this in your own drawing using a single pencil.
+    explanation: Layers of fine crossing lines build the dark jacket. The closer the lines and the more layers cross, the darker the value (how light or dark an area is), all with one color of ink. In an etching, the artist scratches these lines through a wax coating on a metal plate, and acid bites them into the plate to hold ink. Try it with one pencil.
 # ── The Messenger ──
 messenger:
   # The Starry Night

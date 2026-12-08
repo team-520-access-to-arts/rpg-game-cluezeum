@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { artworksFromCopy, exhibitionFromCopy, missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
+import { artworksFromCopy, buttonLabel, exhibitionFromCopy, missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
 import { missions, artworkIds, roleIds, chapterRoles, artworks, allArtworkIds } from './content';
 import { metArtworkIds } from './met-content';
 
@@ -14,6 +14,14 @@ describe('mission copy files', () => {
       expect(m.options).toHaveLength(3);
       expect(m.options[m.correct]).toBeTruthy();
     }
+  });
+  it('shorten button labels by leaving off a trailing definition in brackets', () => {
+    expect(buttonLabel('Cross-hatching (layers of crossing lines)')).toBe('Cross-hatching');
+    expect(buttonLabel('Sideways, in profile (seen from the side)')).toBe('Sideways, in profile');
+    expect(buttonLabel('A dark tree')).toBe('A dark tree');
+    expect(buttonLabel('[Cloud Study] (Paris) view')).toBe('[Cloud Study] (Paris) view');
+    expect(buttonLabel('(only brackets)')).toBe('(only brackets)');
+    expect(load({ ...base, options: ['A (first)', 'B', 'C'], answer: 'A (first)' }).detective.starry.buttons).toEqual(['A', 'B', 'C']);
   });
   it('turn the written answer into the matching option position', () => {
     expect(load(base).detective.starry.correct).toBe(1);

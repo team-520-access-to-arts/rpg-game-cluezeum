@@ -69,7 +69,7 @@ export default function App() {
  if(active&&game){
   if(game.stage==='find')controls=[{label:'Observe',action:viewQuest},{label:'Hint',action:showHint},{label:'Tap artwork',action:()=>tap(id)}];
   if(game.stage==='observe')controls=[{label:'Observe',action:viewQuest},{label:'Hint',action:showHint},{label:'Answer',action:()=>dispatch({type:'answer-mode'})}];
-  if(game.stage==='answer')controls=mission.options.map((label,index)=>({label,action:()=>answer(index)}));
+  if(game.stage==='answer')controls=mission.options.map((label,index)=>({label,shortLabel:mission.buttons[index],action:()=>answer(index)}));
   if(game.stage==='feedback')controls=[{label:'Look again',action:viewQuest},{label:'Journal',action:()=>setDialog('journal')},{label:'Continue',action:()=>dispatch({type:'continue'})}];
   if(game.stage==='branch')controls=[...choices.map(art=>({label:choiceLabel(art),action:()=>dispatch({type:'choose',artwork:art})})),{label:'Journal',action:()=>setDialog('journal')}];
  }

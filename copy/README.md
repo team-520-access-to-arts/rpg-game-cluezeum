@@ -17,7 +17,7 @@ Each file starts with a short guide to its fields. Every role has two endings. `
 ## Editing
 
 1. Open the file and change the text after a field name. Keep the indentation as it is.
-2. In mission files, write the correct answer in `answer` exactly as it appears in `options`. Order the three options as you want them on the device buttons.
+2. In mission files, write the correct answer in `answer` exactly as it appears in `options`. Order the three options as you want them on the device buttons. To explain a technical term, end an option with a short definition in brackets, for example `Stippling (clusters of tiny dots)`. The on-screen list shows the full option, and the device button shows only `Stippling`.
 3. Save. If `npm run dev` is running, the open app updates right away. The deployed site changes once the edit is merged to `main` and the Pages workflow publishes it.
 
 Text with a colon followed by a space (`: `) or starting with a quote, `#`, `-` or `[` must be wrapped in double quotes. Other text, including apostrophes and curly quotes, works as is. For example:
