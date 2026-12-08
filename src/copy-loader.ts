@@ -12,8 +12,10 @@ const fail = (file: string, path: string, problem: string): never => {
 };
 const asMap = (file: string, path: string, value: unknown): Entry =>
   value && typeof value === 'object' && !Array.isArray(value) ? value as Entry : fail(file, path, 'expected a group of named fields');
+// Numbers count as text, so an unquoted year such as `date: 1885` still works.
 const text = (file: string, path: string, value: unknown): string =>
-  typeof value === 'string' && value.trim() ? value.trim() : fail(file, path, 'expected text, but it is missing or empty');
+  typeof value === 'number' && Number.isFinite(value) ? String(value)
+    : typeof value === 'string' && value.trim() ? value.trim() : fail(file, path, 'expected text, but it is missing or empty');
 const onlyKeys = (file: string, path: string, map: Entry, allowed: readonly string[]) => {
   const unknown = Object.keys(map).filter(key => !allowed.includes(key));
   if (unknown.length) fail(file, path, `unknown field${unknown.length > 1 ? 's' : ''} ${unknown.map(k => `"${k}"`).join(', ')}; allowed: ${allowed.join(', ')}`);
@@ -89,4 +91,23 @@ export function rolesFromCopy<R extends string>(file: string, data: unknown, rol
       endings: { form: ending('form'), people: ending('people') },
     }];
   })) as Record<R, Role>;
+}
+
+export interface ArtworkCopy { title: string; artist?: string; date: string; medium: string; status: string; credit: string; source: string; museum?: string; checked?: string; alt: string; detail: string }
+const artworkRequired = ['title', 'date', 'medium', 'status', 'credit', 'source', 'alt', 'detail'] as const;
+const artworkOptional = ['artist', 'museum', 'checked'] as const;
+
+/** Artwork labels and introductions: `artwork → title, artist?, date, medium, status, credit, source, museum?, checked?, alt, detail`. */
+export function artworksFromCopy<A extends string>(file: string, data: unknown, artworks: readonly A[]): Record<A, ArtworkCopy> {
+  const root = asMap(file, '(top level)', data);
+  onlyKeys(file, '(top level)', root, artworks);
+  return Object.fromEntries(artworks.map(id => {
+    const entry = asMap(file, id, root[id]);
+    onlyKeys(file, id, entry, [...artworkRequired, ...artworkOptional]);
+    const fields: Record<string, string> = {};
+    for (const key of artworkRequired) fields[key] = text(file, `${id}.${key}`, entry[key]);
+    for (const key of artworkOptional) if (entry[key] !== undefined && entry[key] !== null) fields[key] = text(file, `${id}.${key}`, entry[key]);
+    if (!/^https:\/\/\S+$/.test(fields.source)) fail(file, `${id}.source`, 'expected a museum record link starting with https://');
+    return [id, fields as unknown as ArtworkCopy];
+  })) as Record<A, ArtworkCopy>;
 }
