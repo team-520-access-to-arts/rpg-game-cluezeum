@@ -93,11 +93,11 @@ export function rolesFromCopy<R extends string>(file: string, data: unknown, rol
   })) as Record<R, Role>;
 }
 
-export interface ArtworkCopy { title: string; artist?: string; date: string; medium: string; status: string; credit: string; source: string; museum?: string; checked?: string; alt: string; detail: string }
-const artworkRequired = ['title', 'date', 'medium', 'status', 'credit', 'source', 'alt', 'detail'] as const;
+export interface ArtworkCopy { title: string; artist?: string; date: string; medium: string; status: string; credit: string; rights: string; source: string; museum?: string; checked?: string; alt: string; detail: string }
+const artworkRequired = ['title', 'date', 'medium', 'status', 'credit', 'rights', 'source', 'alt', 'detail'] as const;
 const artworkOptional = ['artist', 'museum', 'checked'] as const;
 
-/** Artwork labels and introductions: `artwork → title, artist?, date, medium, status, credit, source, museum?, checked?, alt, detail`. */
+/** Artwork labels and introductions: `artwork → title, artist?, date, medium, status, credit, rights, source, museum?, checked?, alt, detail`. */
 export function artworksFromCopy<A extends string>(file: string, data: unknown, artworks: readonly A[]): Record<A, ArtworkCopy> {
   const root = asMap(file, '(top level)', data);
   onlyKeys(file, '(top level)', root, artworks);

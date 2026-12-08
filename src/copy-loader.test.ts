@@ -56,7 +56,7 @@ describe('role copy files', () => {
 });
 
 describe('artwork copy files', () => {
-  const art = { title: 'T', date: 'June 1889', medium: 'Oil on canvas', status: 'On view', credit: 'Gift', source: 'https://example.org/1', alt: 'A', detail: 'D' };
+  const art = { title: 'T', date: 'June 1889', medium: 'Oil on canvas', status: 'On view', credit: 'Gift', rights: 'Public domain', source: 'https://example.org/1', alt: 'A', detail: 'D' };
   const loadArt = (entry: object) => artworksFromCopy('art.yaml', { starry: entry }, ['starry']);
   it('describe every artwork in both chapters, with a museum link and a theme', () => {
     for (const id of allArtworkIds) {
