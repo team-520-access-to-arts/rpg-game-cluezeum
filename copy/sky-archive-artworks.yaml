@@ -9,6 +9,8 @@
 #   medium   medium as the museum records it
 #   status   whether and where the work is on view, as of the checked date
 #   credit   credit line from the museum record
+#   rights   copyright status of the artwork and its image, shown with the credit line
+#            (see ACKNOWLEDGEMENTS.md before changing it)
 #   source   link to the museum record, starting with https://
 #   museum   (optional) museum name, shown with the introduction
 #   checked  (optional) date the museum record was last checked
@@ -26,6 +28,7 @@ met-dawn:
   medium: Watercolor over graphite
   status: Listed in Chasing Clouds; collection record says Not on view. Physical availability unconfirmed.
   credit: Harry G. Sperling Fund, 2005 · 2006.46
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/370637
   museum: The Met
   checked: November 27, 2026
@@ -38,6 +41,7 @@ met-sunset:
   medium: Pastel on blue laid paper
   status: Collection record lists Gallery 852; included in Chasing Clouds.
   credit: Gift from the Karen B. Cohen Collection of Eugène Delacroix, in honor of Philippe de Montebello, 2014 · 2014.732.4
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/342992
   museum: The Met
   checked: November 27, 2026
@@ -50,6 +54,7 @@ met-paris:
   medium: Albumen silver print from glass negative
   status: Collection record lists Gallery 852; included in Chasing Clouds.
   credit: Purchase, The Horace W. Goldsmith Foundation Gift, through Joyce and Robert Menschel, 1987 · 1987.1094
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/265131
   museum: The Met
   checked: November 27, 2026
@@ -62,6 +67,7 @@ met-sea:
   medium: Albumen silver print from two glass negatives
   status: Collection record lists Gallery 852; included in Chasing Clouds.
   credit: Gilman Collection, Purchase, Robert Rosenkranz Gift, 2005 · 2005.100.48
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/283124
   museum: The Met
   checked: November 27, 2026
@@ -74,6 +80,7 @@ met-gouache:
   medium: White gouache on blue paper
   status: Listed in Chasing Clouds; collection record says Not on view. Physical availability unconfirmed.
   credit: Morris K. Jesup Fund, 1982 · 1982.217.4b
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/15505
   museum: The Met
   checked: November 27, 2026
@@ -86,6 +93,7 @@ met-clouds:
   medium: Watercolor on white wove paper
   status: Listed in Chasing Clouds; collection record says Not on view. Physical availability unconfirmed.
   credit: Gift of Mrs. Francis Ormond, 1950 · 50.130.30
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/12062
   museum: The Met
   checked: November 27, 2026
@@ -98,6 +106,7 @@ met-sketch:
   medium: Graphite on off-white wove paper
   status: Listed in Chasing Clouds; collection record says Not on view. Physical availability unconfirmed.
   credit: Purchase, Gifts in memory of Stephen D. Rubin, 1992 · 1992.2.1rr recto
+  rights: Public domain. Image from The Metropolitan Museum of Art, Open Access (CC0).
   source: https://www.metmuseum.org/art/collection/search/15382
   museum: The Met
   checked: November 27, 2026

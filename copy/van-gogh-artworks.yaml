@@ -9,6 +9,8 @@
 #   medium   medium as the museum records it
 #   status   whether and where the work is on view, as of the checked date
 #   credit   credit line from the museum record
+#   rights   copyright status of the artwork and its image, shown with the credit line
+#            (see ACKNOWLEDGEMENTS.md before changing it)
 #   source   link to the museum record, starting with https://
 #   museum   (optional) museum name, shown with the introduction
 #   checked  (optional) date the museum record was last checked
@@ -24,6 +26,7 @@ starry:
   medium: Oil on canvas
   status: On view · Gallery 501
   credit: Acquired through the Lillie P. Bliss Bequest (by exchange)
+  rights: Artwork in the public domain. Image courtesy of The Museum of Modern Art, New York (www.moma.org), used for non-commercial education under MoMA's fair use terms; not covered by this project's licenses.
   source: https://www.moma.org/collection/works/79802
   alt: A blue night sky with bright stars and a crescent moon above a village; a dark cypress rises at the left.
   detail: MoMA identifies the tall foreground tree as a cypress. The scene combines observation and imagination.
@@ -33,6 +36,7 @@ olive:
   medium: Oil on canvas
   status: On view · Gallery 501
   credit: Mrs. John Hay Whitney Bequest
+  rights: Artwork in the public domain. Image courtesy of The Museum of Modern Art, New York (www.moma.org), used for non-commercial education under MoMA's fair use terms; not covered by this project's licenses.
   source: https://www.moma.org/collection/works/80013
   alt: Twisting olive trees beneath blue mountains and a pale, curling cloud.
   detail: Painted at Saint-Rémy in 1889. MoMA discusses this landscape alongside The Starry Night.
@@ -42,6 +46,7 @@ roulin:
   medium: Oil on canvas
   status: Collection work · Not on view
   credit: Acquired by exchange, 1989; full credit in the MoMA record
+  rights: Artwork in the public domain. Image courtesy of The Museum of Modern Art, New York (www.moma.org), used for non-commercial education under MoMA's fair use terms; not covered by this project's licenses.
   source: https://www.moma.org/collection/works/79105
   alt: A bearded man in a blue uniform and cap marked POSTES, against a green floral background.
   detail: Joseph Roulin was a postal employee and a friend of Van Gogh in Arles.
@@ -51,6 +56,7 @@ potato:
   medium: Lithograph
   status: Collection work · Not on view
   credit: Gift of Mr. and Mrs. A. A. Rosen
+  rights: Artwork in the public domain. Image courtesy of The Museum of Modern Art, New York (www.moma.org), used for non-commercial education under MoMA's fair use terms; not covered by this project's licenses.
   source: https://www.moma.org/collection/works/64997
   alt: Five figures sit around a table beneath a hanging lamp. The central foreground figure faces away.
   detail: This MoMA work is a lithograph, not the similarly titled oil painting.
@@ -60,6 +66,7 @@ gachet:
   medium: Etching
   status: Collection work · Not on view
   credit: Gift of Abby Aldrich Rockefeller
+  rights: Artwork in the public domain. Image courtesy of The Museum of Modern Art, New York (www.moma.org), used for non-commercial education under MoMA's fair use terms; not covered by this project's licenses.
   source: https://www.moma.org/collection/works/71621
   alt: An etched portrait of a man holding a pipe near his face; fine lines model his hair, hand, and jacket.
   detail: The full title is Portrait of Dr. Gachet (Man with a Pipe). This work is an etching.

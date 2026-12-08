@@ -43,3 +43,7 @@ The checks find missing or empty fields, misspelled field names, a role or artwo
 - **Accuracy.** Artwork details must match the museum records. Image descriptions (`alt`) should describe only what is visible. Questions should be about details players can see or about the museum record. Check changes against [docs/met-sources.md](../docs/met-sources.md) and [docs/asset-sources.md](../docs/asset-sources.md).
 - **Tests use some text.** The browser tests in `tests/` search for a few strings, such as the heading "The cypress clue", the hint "Start at the bottom-left" and some role names. Update them if you change those strings.
 - **Still in code:** each artwork's theme (`form` or `people`) in `src/content.ts`, which sets branch order and endings. Interface text such as button labels, screen headings and the "A few things to know" dialog is in `src/App.tsx`.
+
+## License
+
+The original writing in this folder is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE) (CC BY-NC 4.0). Others may share and adapt it for non-commercial purposes if they credit "Cluezeum game writing by Team 520 Access to Arts, CC BY-NC 4.0". Facts, titles and credit lines taken from museum records are not covered. The project's code is under the MIT License in the repository root.
