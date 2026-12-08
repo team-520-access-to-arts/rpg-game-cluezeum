@@ -59,6 +59,7 @@ No Supabase or server setup is needed. Repository write access and permission to
 - `public/art/`: verified artwork reproductions.
 - `tests/`: browser flow checks.
 - `docs/superpowers/specs/2026-11-13-cluezeum-design.md`: approved design.
+- `AGENTS.md`, `CLAUDE.md`, `.claude/rules/`: instructions for AI coding agents working in this repository.
 
 ## Verification status
 
