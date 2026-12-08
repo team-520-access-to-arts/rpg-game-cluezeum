@@ -55,7 +55,7 @@ detective:
     answer: POSTES
     hint: Look along the yellow band on the blue cap. Enlarge the artwork if needed.
     clue: A working life
-    explanation: POSTES is visible on the cap. MoMA identifies Roulin as a postal employee; this clue connects appearance and occupation.
+    explanation: "POSTES, French for “postal service”, is painted on the cap. Joseph Roulin was a postal employee in Arles, in the south of France, and a close friend of Van Gogh. He always wore his uniform proudly, so it ties his appearance to his working life."
   # The Potato Eaters
   potato:
     title: Who is at the table?
@@ -256,7 +256,7 @@ messenger:
     answer: Blue
     hint: Use the full-color artwork, not a monochrome thumbnail.
     clue: The blue uniform
-    explanation: The cap and coat are blue. MoMA identifies Roulin as a postal employee and Van Gogh’s friend; the game’s postcard mission is invented.
+    explanation: "The cap and coat are Roulin’s blue postal uniform, which he always wore proudly. He worked for the post office in Arles and was such a close friend that Van Gogh painted him six times. The game’s postcard mission is invented."
   # The Potato Eaters
   potato:
     title: An evening message
