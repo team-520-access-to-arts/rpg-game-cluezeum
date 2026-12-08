@@ -1,6 +1,7 @@
-import { metArtworks, metArtworkIds, metMissions, metRoles } from './met-content';
-import { missionsByRole, type Mission } from './mission-copy';
+import { metArtworks, metArtworkIds, metRoles } from './met-content';
+import { missionsByArtwork, missionsByRole, type Mission } from './mission-copy';
 import vanGoghCopy from '../copy/van-gogh-missions.yaml';
+import skyArchiveCopy from '../copy/sky-archive-missions.yaml';
 export const artworkIds = ['starry', 'olive', 'roulin', 'potato', 'gachet'] as const;
 type MomaArtworkId = typeof artworkIds[number];
 export type ArtworkId = MomaArtworkId | typeof metArtworkIds[number];
@@ -33,6 +34,7 @@ const momaArtworks: Record<MomaArtworkId, Artwork> = {
 };
 export type { Mission } from './mission-copy';
 export const momaMissions = missionsByRole('van-gogh-missions.yaml', vanGoghCopy, roleIds, artworkIds);
+export const metMissions = missionsByArtwork('sky-archive-missions.yaml', skyArchiveCopy, roleIds, metArtworkIds);
 export const imageUrl = (id: ArtworkId) => `${import.meta.env.BASE_URL}art/${id}.jpg`;
 
 export const allArtworkIds: ArtworkId[] = [...artworkIds,...metArtworkIds];
