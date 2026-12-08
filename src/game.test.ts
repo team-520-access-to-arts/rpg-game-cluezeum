@@ -4,7 +4,7 @@ import { roles, missions, momaMissions, artworkIds } from './content';
 
 describe('five-stop stories', () => {
   const endings = new Set<string>();
-  for (const role of ['detective', 'collector', 'artist', 'roulin'] as const) {
+  for (const role of ['detective', 'collector', 'artist', 'messenger'] as const) {
     for (const choices of [[0,0],[0,1],[1,0],[1,1]]) {
       it(`${role} completes route ${choices}`, () => {
         let s = createGame(role);

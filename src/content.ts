@@ -8,7 +8,7 @@ export type ArtworkId = MomaArtworkId | typeof metArtworkIds[number];
 export type ChapterId = 'moma' | 'met';
 export interface Artwork { title:string; artist?:string; date:string; medium:string; source:string; status:string; credit:string; alt:string; detail:string; theme:Theme; museum?:string; checked?:string }
 export interface Role { name:string; label:string; subtitle:string; story:string; symbol:string; endings:Record<Theme,{title:string;text:string}> }
-export const roleIds = ['detective', 'collector', 'artist', 'roulin'] as const;
+export const roleIds = ['detective', 'collector', 'artist', 'messenger'] as const;
 export type RoleId = typeof roleIds[number];
 export type Theme = 'form' | 'people';
 export const roles: Record<RoleId, { name: string; label: string; subtitle: string; story: string; symbol: string; endings: Record<Theme, { title: string; text: string }> }> = {
@@ -21,7 +21,7 @@ export const roles: Record<RoleId, { name: string; label: string; subtitle: stri
   artist: { name: 'The Artist', label: 'Artist', subtitle: 'See the world in a new way.', symbol: 'pen', story: 'Fill an imaginary sketchbook with five ways of seeing. Borrow an idea from each work—not the image itself—and choose what your own next work will explore.', endings: {
     form: { title: 'Rhythm Maker', text: 'Your sketchbook is full of energetic marks: curved paths, crossing lines, and bright shapes against dark ones. Your next drawing begins with a rhythm. Find something ordinary nearby and draw the movement you see in it.' },
     people: { title: 'Story Painter', text: 'Your sketchbook follows the human presence in a scene: a roof, a shared table, a hand near a face. Your next drawing begins with a gesture. What small detail would help someone feel the story without words?' } } },
-  roulin: { name: 'The Messenger', label: 'Historical figure', subtitle: 'Walk an imagined trail as Roulin.', symbol: 'mail', story: 'Take an imagined role inspired by Joseph Roulin, Van Gogh’s friend and a postal employee. Gather five visual postcards for a visitor. This adventure is fiction, not Roulin’s testimony.', endings: {
+  messenger: { name: 'The Messenger', label: 'Historical figure', subtitle: 'Walk an imagined trail as Roulin.', symbol: 'mail', story: 'Take an imagined role inspired by Joseph Roulin, Van Gogh’s friend and a postal employee. Gather five visual postcards for a visitor. This adventure is fiction, not Roulin’s testimony.', endings: {
     form: { title: 'Messenger of Places', text: 'Your imaginary postcards carry the movement of places: a night sky, a grove, and the marks that bring a scene to life. Your message to the next visitor is simple: slow down, and follow where the lines lead.' },
     people: { title: 'Messenger of People', text: 'Your imaginary postcards carry moments of company and attention. A portrait and a shared table become invitations to notice other people. Your message to the next visitor: a small gesture can tell a large story.' } } },
 };
@@ -33,10 +33,8 @@ const momaArtworks: Record<MomaArtworkId, Artwork> = {
   gachet: { title:'Portrait of Dr. Gachet', date:'1890', medium:'Etching', source:'https://www.moma.org/collection/works/71621', status:'Collection work · Not on view', credit:'Gift of Abby Aldrich Rockefeller', alt:'An etched portrait of a man holding a pipe near his face; fine lines model his hair, hand, and jacket.', detail:'The full title is Portrait of Dr. Gachet (Man with a Pipe). This work is an etching.', theme:'form' },
 };
 export type { Mission } from './mission-copy';
-// The copy files call the Messenger role "messenger"; its game ID stays "roulin" so existing saves load.
-const copyRoleKeys = { roulin: 'messenger' } as const;
-export const momaMissions = missionsByRole('van-gogh-missions.yaml', vanGoghCopy, roleIds, artworkIds, copyRoleKeys);
-export const metMissions = missionsByArtwork('sky-archive-missions.yaml', skyArchiveCopy, roleIds, metArtworkIds, copyRoleKeys);
+export const momaMissions = missionsByRole('van-gogh-missions.yaml', vanGoghCopy, roleIds, artworkIds);
+export const metMissions = missionsByArtwork('sky-archive-missions.yaml', skyArchiveCopy, roleIds, metArtworkIds);
 export const imageUrl = (id: ArtworkId) => `${import.meta.env.BASE_URL}art/${id}.jpg`;
 
 export const allArtworkIds: ArtworkId[] = [...artworkIds,...metArtworkIds];

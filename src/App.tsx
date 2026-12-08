@@ -8,7 +8,7 @@ import { clearProgress, loadProgress, saveProgress } from './persistence';
 import { Device, type Control } from './components/Device';
 import { Gallery } from './components/Gallery';
 import { Modal } from './components/Modal';
-const roleIcons = {detective:Search,collector:Frame,artist:PenTool,roulin:Mail};
+const roleIcons = {detective:Search,collector:Frame,artist:PenTool,messenger:Mail};
 type Dialog = 'about'|'journal'|'restart'|'audio'|ArtworkId|null;
 type Page = 'home'|'roles'|'play';
 export default function App() {
@@ -96,7 +96,7 @@ export default function App() {
    <div className="section-heading"><div><div className="eyebrow"><span className="dot"/>01 / CHOOSE YOUR PERSPECTIVE</div><h1 ref={titleRef} tabIndex={-1} className="page-title">Who will you become?</h1><p>{total} artworks. Four different ways to see them.</p></div></div>
    {message&&<p className="notice" role="status">{message}</p>}
    <div className="role-grid">{roleIds.map((r,i)=>{const Icon=roleIcons[r];return <button key={r} className={`role-card ${roleIndex===i?'selected':''}`} aria-label={`Choose ${roles[r].label}`} aria-pressed={roleIndex===i} onClick={()=>setRoleIndex(i)}><span className="role-icon"><Icon size={23}/></span>{roleIndex===i&&<Check size={17} className="selected-tick"/>}<h2>{roles[r].name}</h2><p>{roles[r].subtitle}</p></button>})}</div>
-   <div className="role-bottom"><div className="role-story"><div className="eyebrow">YOUR FICTIONAL STORY BEGINS HERE</div><h2>{isMet?'An imaginary sky archive':role==='roulin'?'An imagined postcard trail':'The thread between things'}</h2><p>{roles[role].story}</p><button className="primary" onClick={start}>Start adventure<ArrowRight size={18}/></button><p className="gallery-help">Fictional adventures. Real artworks. No specialist knowledge needed.</p></div><Device controls={controls} heading="CHOOSE A ROLE" progress={`${roleIndex+1} / 4`}><h2>{roles[role].name}</h2><p>{roles[role].subtitle}</p><div className="screen-legend"><span>△ PREVIOUS</span><span>○ NEXT</span><span>□ CHOOSE</span></div></Device></div>
+   <div className="role-bottom"><div className="role-story"><div className="eyebrow">YOUR FICTIONAL STORY BEGINS HERE</div><h2>{isMet?'An imaginary sky archive':role==='messenger'?'An imagined postcard trail':'The thread between things'}</h2><p>{roles[role].story}</p><button className="primary" onClick={start}>Start adventure<ArrowRight size={18}/></button><p className="gallery-help">Fictional adventures. Real artworks. No specialist knowledge needed.</p></div><Device controls={controls} heading="CHOOSE A ROLE" progress={`${roleIndex+1} / 4`}><h2>{roles[role].name}</h2><p>{roles[role].subtitle}</p><div className="screen-legend"><span>△ PREVIOUS</span><span>○ NEXT</span><span>□ CHOOSE</span></div></Device></div>
   </>}
   {active&&game&&game.stage!=='ending'&&<>
    <div className="play-heading"><div className="eyebrow"><span className="dot"/>{roles[game.role].name} · {title.toUpperCase()}</div><div className="progress-dots" aria-label={`${game.answers.length} of ${total} clues collected`}><span>{game.answers.length} / {total} CLUES</span>{artworkIds.map((a,i)=><i key={a} className={i<game.answers.length?'done':''}/>)}</div></div>

@@ -27,11 +27,6 @@ describe('mission copy files', () => {
     expect(() => load(entry)).toThrow(/copy\/test\.yaml/);
     expect(() => load(entry)).toThrow(message);
   });
-  it('read a role under its copy name and reject the game ID there', () => {
-    const named = { messenger: { starry: base } };
-    expect(missionsByRole('test.yaml', named, ['roulin'], ['starry'], { roulin: 'messenger' }).roulin.starry.title).toBe('T');
-    expect(() => missionsByRole('test.yaml', { roulin: { starry: base } }, ['roulin'], ['starry'], { roulin: 'messenger' })).toThrow(/unknown field "roulin"/);
-  });
   it('report a missing artwork or role prompt', () => {
     expect(() => missionsByRole('test.yaml', { detective: {} }, ['detective'], ['starry'])).toThrow(/"detective\.starry"/);
     const { prompt, ...shared } = base;
