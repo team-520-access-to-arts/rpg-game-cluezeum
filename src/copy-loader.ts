@@ -1,4 +1,4 @@
-// Reads the editable mission copy in /copy and turns it into the Mission records the game uses.
+// Reads the editable copy files in /copy and turns them into the records the game uses.
 // Mistakes in a copy file (a missing field, a typo in a key, an answer that is not one of the
 // options) stop the app with a message that names the file and the entry to fix.
 
@@ -8,7 +8,7 @@ const sharedFields = ['title', 'question', 'options', 'answer', 'hint', 'clue', 
 type Entry = Record<string, unknown>;
 
 const fail = (file: string, path: string, problem: string): never => {
-  throw new Error(`Mission copy error in copy/${file} at "${path}": ${problem}`);
+  throw new Error(`Copy error in copy/${file} at "${path}": ${problem}`);
 };
 const asMap = (file: string, path: string, value: unknown): Entry =>
   value && typeof value === 'object' && !Array.isArray(value) ? value as Entry : fail(file, path, 'expected a group of named fields');

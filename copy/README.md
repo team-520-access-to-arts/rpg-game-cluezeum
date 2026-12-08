@@ -26,7 +26,7 @@ prompt: "Open a case file: how can an image record a changing sky?"
 When the app or tests load, every mission is checked. A broken file stops the app with a message naming the file and the entry to fix, for example:
 
 ```
-Mission copy error in copy/van-gogh-missions.yaml at "detective.starry.answer": "A tall tree" must match one of the options word for word
+Copy error in copy/van-gogh-missions.yaml at "detective.starry.answer": "A tall tree" must match one of the options word for word
 ```
 
 The checks find missing or empty fields, misspelled field names, a role or artwork with no mission, options that are not exactly three, and answers that match no option. Run `npm test` before opening a pull request.

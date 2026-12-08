@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { missionsByArtwork, missionsByRole } from './mission-copy';
+import { missionsByArtwork, missionsByRole } from './copy-loader';
 import { missions, artworkIds, roleIds } from './content';
 import { metArtworkIds } from './met-content';
 
