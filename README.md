@@ -82,6 +82,6 @@ Cluezeum is a non-commercial educational project, and it is licensed in two part
 The artwork images in `public/art/` are **not** covered by either license:
 
 - **The Met (Sky Archive):** public domain images released under the Met's Open Access policy (CC0).
-- **MoMA (Van Gogh Chapter):** the works are public domain, but the images are MoMA reproductions. This project uses them for non-commercial education with credit. Other uses need MoMA's permission.
+- **MoMA (Van Gogh Chapter):** the works are public domain, but the images are MoMA reproductions. MoMA's website terms allow downloading them for non-commercial educational fair use, with credit to the artist and www.moma.org. That is how this project uses them. Other uses need a license from MoMA.
 
 See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md) for full credits, each image's source, and the third-party software and fonts. This project is not affiliated with MoMA or The Met.

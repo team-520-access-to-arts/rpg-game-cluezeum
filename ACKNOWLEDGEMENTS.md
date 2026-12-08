@@ -8,7 +8,9 @@ This project's code is under the [MIT License](LICENSE). Its original game writi
 
 All five works are by Vincent van Gogh (1853–1890). The original works are in the public domain.
 
-The image files are reproductions from MoMA's online collection. MoMA does not release its collection images under an open license: its [API terms](https://api.moma.org/Home/Terms) place collection *data* under CC0 but exclude images. This project uses them for non-commercial educational purposes, with credit to MoMA. Any other use needs permission. MoMA directs image licensing requests to Art Resource (North America) and Scala Archives (elsewhere), via its [image permissions page](https://www.moma.org/explore/collection/image_permissions).
+The image files are reproductions downloaded from MoMA's online collection. MoMA keeps its rights in them and does not release them under an open license. MoMA's [website terms](https://www.moma.org/about/about-this-site) allow fair use, which "includes the use of protected materials for noncommercial educational purposes, such as teaching, scholarship, research, criticism, commentary, and news reporting". For such uses, users "are welcome to [download files] without MoMA's express permission". This project uses the images on that basis, and cites the artist, the source and www.moma.org as the terms ask.
+
+The images are not covered by this project's licenses. Anyone reusing them must keep to fair use under MoMA's terms. Any other use, including commercial use, needs a license: MoMA directs requests to Art Resource (North America) and Scala Archives (elsewhere), via its [image permissions page](https://www.moma.org/explore/collection/image_permissions).
 
 | Image file | Work | Medium | Credit line | Collection record |
 | --- | --- | --- | --- | --- |
@@ -18,7 +20,7 @@ The image files are reproductions from MoMA's online collection. MoMA does not r
 | `potato.jpg` | *The Potato Eaters*, 1885 | Lithograph | Gift of Mr. and Mrs. A. A. Rosen | [64997](https://www.moma.org/collection/works/64997) |
 | `gachet.jpg` | *Portrait of Dr. Gachet (Man with a Pipe)*, 1890 | Etching | Gift of Abby Aldrich Rockefeller | [71621](https://www.moma.org/collection/works/71621) |
 
-Images courtesy of The Museum of Modern Art, New York.
+Images: Vincent van Gogh, courtesy of The Museum of Modern Art, New York, http://www.moma.org.
 
 ## The Sky Archive: The Metropolitan Museum of Art, New York
 
