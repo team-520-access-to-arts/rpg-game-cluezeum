@@ -1,11 +1,13 @@
 # Game copy
 
-This folder holds Cluezeum's story text: every artwork question and clue, plus each role's introduction and endings. The app reads these files directly, so what you write here is what players see.
+This folder holds the text players read in Cluezeum: artwork details, every artwork question and clue, and each role's introduction and endings. The app reads these files directly, so what you write here is what players see.
 
 | File | Chapter | Contents |
 | --- | --- | --- |
-| `van-gogh-missions.yaml` | The Van Gogh Chapter (MoMA, 5 works) | Missions, by role → artwork. Each role has its own mission per artwork. |
-| `sky-archive-missions.yaml` | The Sky Archive (The Met, 7 works) | Missions, by artwork. Roles share one question per artwork and each has its own `prompts` entry. |
+| `van-gogh-artworks.yaml` | The Van Gogh Chapter (MoMA, 5 works) | Each artwork's title, date, medium, display status, credit, museum link, image description and introduction. |
+| `sky-archive-artworks.yaml` | The Sky Archive (The Met, 7 works) | The same, plus artist, museum and the date each record was checked. |
+| `van-gogh-missions.yaml` | The Van Gogh Chapter | Missions, by role → artwork. Each role has its own mission per artwork. |
+| `sky-archive-missions.yaml` | The Sky Archive | Missions, by artwork. Roles share one question per artwork and each has its own `prompts` entry. |
 | `van-gogh-roles.yaml` | The Van Gogh Chapter | Each role's name, card label, tagline, introduction and two endings. |
 | `sky-archive-roles.yaml` | The Sky Archive | The same, for this chapter. |
 
@@ -25,18 +27,18 @@ prompt: "Open a case file: how can an image record a changing sky?"
 
 ## What is checked
 
-When the app or tests load, every mission and role is checked. A broken file stops the app with a message naming the file and the entry to fix, for example:
+When the app or tests load, every artwork, mission and role is checked. A broken file stops the app with a message naming the file and the entry to fix, for example:
 
 ```
 Copy error in copy/van-gogh-missions.yaml at "detective.starry.answer": "A tall tree" must match one of the options word for word
 ```
 
-The checks find missing or empty fields, misspelled field names, a role or artwork with no mission, a role missing an ending, options that are not exactly three, and answers that match no option. Run `npm test` before opening a pull request.
+The checks find missing or empty fields, misspelled field names, a role or artwork with no mission, a role missing an ending, a museum link that doesn't start with `https://`, options that are not exactly three, and answers that match no option. Run `npm test` before opening a pull request.
 
 ## Keep in mind
 
 - **Keys are IDs.** Leave ending keys (`form`, `people`), role keys (`detective`, `collector`, `artist`, `messenger`) and artwork keys (`starry`, `met-dawn`, …) unchanged. In the Van Gogh file, `roulin` under a role is the *Portrait of Joseph Roulin* artwork, not the Messenger. The comment above each artwork gives its title.
 - **Saved games store option positions.** Rewording is always safe. Moving the correct answer to a different position makes in-progress saves unreadable, so those players start over after a notice.
-- **Accuracy.** Questions should be about details players can see or about the museum record. Check changes against [docs/met-sources.md](../docs/met-sources.md) and [docs/asset-sources.md](../docs/asset-sources.md).
+- **Accuracy.** Artwork details must match the museum records. Image descriptions (`alt`) should describe only what is visible. Questions should be about details players can see or about the museum record. Check changes against [docs/met-sources.md](../docs/met-sources.md) and [docs/asset-sources.md](../docs/asset-sources.md).
 - **Tests use some text.** The browser tests in `tests/` search for a few strings, such as the heading "The cypress clue", the hint "Start at the bottom-left" and some role names. Update them if you change those strings.
-- Artwork details (titles, dates, captions, museum records) remain in `src/content.ts` and `src/met-content.ts`, alongside the source checks in `docs/`.
+- **Still in code:** each artwork's theme (`form` or `people`), which sets branch order and endings (`src/content.ts`), and the Chasing Clouds exhibition note and dates (`src/met-content.ts`).

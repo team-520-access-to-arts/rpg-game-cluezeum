@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
-import { missions, artworkIds, roleIds, chapterRoles } from './content';
+import { artworksFromCopy, missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
+import { missions, artworkIds, roleIds, chapterRoles, artworks, allArtworkIds } from './content';
 import { metArtworkIds } from './met-content';
 
 const base = { title: 'T', prompt: 'P', question: 'Q?', options: ['A', 'B', 'C'], answer: 'B', hint: 'H', clue: 'C', explanation: 'E' };
@@ -52,5 +52,29 @@ describe('role copy files', () => {
   ])('report %s with the file and entry to fix', (_, entry, message) => {
     expect(() => loadRole(entry)).toThrow(/copy\/roles\.yaml/);
     expect(() => loadRole(entry)).toThrow(message);
+  });
+});
+
+describe('artwork copy files', () => {
+  const art = { title: 'T', date: 'June 1889', medium: 'Oil on canvas', status: 'On view', credit: 'Gift', source: 'https://example.org/1', alt: 'A', detail: 'D' };
+  const loadArt = (entry: object) => artworksFromCopy('art.yaml', { starry: entry }, ['starry']);
+  it('describe every artwork in both chapters, with a museum link and a theme', () => {
+    for (const id of allArtworkIds) {
+      expect(artworks[id].source).toMatch(/^https:\/\//);
+      expect(['form', 'people']).toContain(artworks[id].theme);
+    }
+  });
+  it('accept an unquoted year and leave out optional fields', () => {
+    const loaded = loadArt({ ...art, date: 1885 }).starry;
+    expect(loaded.date).toBe('1885');
+    expect(loaded).not.toHaveProperty('artist');
+  });
+  it.each([
+    ['a link that is not https', { ...art, source: 'moma.org/works/1' }, /starry\.source.*https:\/\//],
+    ['a missing image description', { ...art, alt: '' }, /starry\.alt.*missing or empty/],
+    ['a misspelled field', { ...art, credits: 'x' }, /unknown field "credits"/],
+  ])('report %s with the file and entry to fix', (_, entry, message) => {
+    expect(() => loadArt(entry)).toThrow(/copy\/art\.yaml/);
+    expect(() => loadArt(entry)).toThrow(message);
   });
 });
