@@ -1,0 +1,69 @@
+# The Sky Archive (The Met, Chasing Clouds) — role introductions and endings
+#
+# Edit the text here and save: the app picks up changes automatically (see copy/README.md).
+#
+#   name      full role name, used in the field journal and ending screen ("The Detective")
+#   label     short name on the role card and its button ("Detective")
+#   subtitle  one-line tagline on the role card
+#   story     introduction shown once the role is selected
+#   endings   two endings per role, each with a title and text:
+#     form    for players whose route choices are "Explore image-making"
+#     people  for players whose route choices are "Follow observation"
+#             Players make two route choices. If they point different ways, the second decides.
+#
+# Keep the role keys (detective, collector, artist, messenger) and the ending keys
+# (form, people) unchanged: the game uses them.
+# Endings should stay consistent with the Met records (docs/met-sources.md).
+
+# ── The Detective ──
+detective:
+  name: The Detective
+  label: Detective
+  subtitle: Separate observation from technique.
+  story: An imaginary sky archive needs an evidence trail. Inspect seven real works, compare their materials and views, and decide whether your final case follows observation or image-making.
+  endings:
+    form:
+      title: The Image-Making Case
+      text: "You file a case about how images are made: contrasting colors, a joined photograph, and marks on different papers. Your fictional archive makes its evidence and sources visible."
+    people:
+      title: The Observation Case
+      text: "You file a case about looking: a dated note, a city skyline and a sky-filled sheet. Your fictional archive records observations without inventing the artists’ thoughts."
+# ── The Collector ──
+collector:
+  name: The Collector
+  label: Collector
+  subtitle: Gather seven ways to hold a sky.
+  story: Build an imaginary collection of sky studies. Your choices decide whether the collection emphasizes close observation or the materials and techniques that give an image form.
+  endings:
+    form:
+      title: The Cabinet of Methods
+      text: "Your imagined collection pairs works by method: pastel beside watercolor, a constructed photograph beside a graphite drawing. The labels explain what each source actually supports."
+    people:
+      title: The Cabinet of Looking
+      text: Your imagined collection invites viewers to compare time, place and scale. Seven distinct works become a guide to looking, with each historical claim linked to a museum record.
+# ── The Artist ──
+artist:
+  name: The Artist
+  label: Artist
+  subtitle: Build a sketchbook of possibilities.
+  story: Fill an imaginary sketchbook with lessons from seven documented works. Choose whether your next study begins with an observation or with an experiment in materials.
+  endings:
+    form:
+      title: The Studio of Sky
+      text: "Your imaginary sketchbook ends with an experiment: compare white marks on blue paper with gray lines on a pale page. Make something of your own, and label what you tried."
+    people:
+      title: The Open-Air Notebook
+      text: Your imaginary sketchbook ends with an invitation to look outside. Record the time and a detail you can see, then draw it. Your observation belongs to you, not to the historical artists.
+# ── The Messenger ──
+messenger:
+  name: The Messenger
+  label: Messenger
+  subtitle: Share a sky guide with a friend.
+  story: Play an invented present-day messenger assembling a guide for a friend. Gather seven accurate introductions and decide whether to share a trail of observations or a trail of techniques. This role is not a historical person.
+  endings:
+    form:
+      title: A Letter About Making
+      text: "Your imaginary letter explains that a sky image is also made of choices: color, paper, lines and photographic technique. It invites your friend to inspect the works and their sources."
+    people:
+      title: A Letter About Looking
+      text: Your imaginary letter asks your friend to notice a date, a skyline and the space around a cloud. You share a way of looking while keeping facts separate from your own story.

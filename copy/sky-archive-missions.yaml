@@ -1,0 +1,138 @@
+# The Sky Archive (The Met, Chasing Clouds) — mission questions and clues
+#
+# Edit the text here and save: the app picks up changes automatically (see copy/README.md).
+# Layout: artwork → mission. Every role answers the same question about an artwork,
+# but each role is introduced with its own prompt.
+#
+#   title        heading on the question screen
+#   prompts      what each role is asked to look for when they reach the artwork
+#                (detective, collector, artist, messenger)
+#   question     the question itself
+#   options      exactly three answers, shown in this order on the device buttons
+#   answer       the correct option, copied word for word from the options list
+#   hint         read out or shown when the player asks for help
+#   clue         short name of the clue saved to the field journal
+#   explanation  shown after a correct answer
+#
+# Keep the artwork and role keys (met-dawn, detective, …) unchanged: the game uses them.
+# Answers and explanations should stay consistent with the Met records (docs/met-sources.md).
+
+# ── Landscape with rising sun, December 1, 1828, 8:30 a.m. ──
+met-dawn:
+  title: The first entry
+  prompts:
+    detective: "Open an imaginary case file: how can an image record a changing sky? Begin with evidence written on the sheet."
+    collector: Begin an imaginary collection of ways to record the sky. Find the note that makes this entry specific.
+    artist: Start an imaginary field sketchbook. Find the observation note you could learn from when recording your own sky.
+    messenger: As an imaginary present-day messenger, begin a sky guide for a friend. Find the note that supplies the first entry with a time.
+  question: Where is the handwritten weather note?
+  options:
+    - At the upper right
+    - Across the bottom edge
+    - Inside a painted building
+  answer: At the upper right
+  hint: Look along the top edge of the sheet, toward the right.
+  clue: A sky with a timestamp
+  explanation: The note is at upper right. The museum record explains its date, time and wind direction; those details give your imaginary archive a documented starting point.
+# ── Sunset ──
+met-sunset:
+  title: Light in contrast
+  prompts:
+    detective: Add a color clue to your case. Compare what light and clouds do when placed beside one another.
+    collector: Choose a color relationship for your collection. Look for warm light between cool cloud shapes.
+    artist: Gather a lesson in color contrast. Compare the clouds with the light between them.
+    messenger: Prepare a message about color. Choose a detail your friend can find without specialist knowledge.
+  question: Which colors brighten the gaps between the blue-gray clouds?
+  options:
+    - Solid black
+    - Yellow and orange
+    - Bright green
+  answer: Yellow and orange
+  hint: Compare the warm bands near the horizon with the cooler clouds above.
+  clue: Warm light, cool clouds
+  explanation: Yellow and orange light contrasts with blue-gray clouds. This visible contrast also appears in the journal observations discussed by The Met.
+# ── [Cloud Study, Paris] ──
+met-paris:
+  title: A sky above a city
+  prompts:
+    detective: Add a location clue. Search below the clouds for a visible link between the sky and a city.
+    collector: Give your collection a sense of place. Find what sits beneath the photographed sky.
+    artist: Study a framing choice. Find how a small strip of city can accompany a large sky.
+    messenger: Give your friend a landmark within the image. Look beneath the cloud shapes.
+  question: What anchors the sky to a place below?
+  options:
+    - An empty ocean
+    - A snowy mountain
+    - Rooftops and a dome
+  answer: Rooftops and a dome
+  hint: Look below the clouds at the dark skyline.
+  clue: A skyline gives scale
+  explanation: Rooftops and a dome sit below the clouds. They give your comparison a visible reference for the expanse of sky; the Met title identifies Paris.
+# ── Mediterranean Sea - Sète ──
+met-sea:
+  title: Two negatives, one view
+  prompts:
+    detective: "You have compared color and a city view. Now test how a convincing sky photograph was made: read the museum introduction before answering."
+    collector: Place this beside your first photograph and pastel. Read how the image was assembled before deciding how to describe it.
+    artist: Compare drawing with photographic construction. Read the documented process, then locate its joining line.
+    messenger: "Make your message accurate: read the museum’s explanation of the two negatives before describing this view."
+  question: According to the museum introduction, where do the two negatives meet?
+  options:
+    - At the horizon
+    - At the top edge
+    - In the signature
+  answer: At the horizon
+  hint: Read the artwork introduction, then find the boundary between water and sky.
+  clue: A constructed horizon
+  explanation: The Met identifies the horizon as the join between the sea and sky negatives. This is documented photographic technique, not a secret invented for the story.
+# ── Cloud Study (recto, from sketchbook) ──
+met-gouache:
+  title: The page is part of the sky
+  prompts:
+    detective: Trace another way to build a sky. Inspect the support as well as the marks on it.
+    collector: Collect a pairing of material and color. Look at what the white marks rest on.
+    artist: Plan a material experiment for your own sketchbook. Identify the page color beneath the marks.
+    messenger: Send a small material discovery. Look at the page beneath the white marks.
+  question: What color is the paper beneath the white gouache?
+  options:
+    - Red
+    - Blue
+    - Black
+  answer: Blue
+  hint: Look at the broad area around the faint white clouds; the material is also in the caption.
+  clue: Blue paper, white marks
+  explanation: The blue support and white gouache are both visible and documented in the Met record. Your archive can compare this with a work made on white paper.
+# ── Clouds ──
+met-clouds:
+  title: Room for the sky
+  prompts:
+    detective: Test how the amount of space changes your attention. Compare the sky with the landscape below.
+    collector: Consider how to display a sky that fills a tall sheet. Find what the composition gives the most room.
+    artist: Gather a lesson in proportion. Compare the space given to sky, land and water.
+    messenger: Invite your friend to look upward. Notice how much of this sheet is given to clouds.
+  question: Which occupies most of this tall composition?
+  options:
+    - A city street
+    - A close-up face
+    - The sky and clouds
+  answer: The sky and clouds
+  hint: Compare the large upper area with the narrow land and water at the bottom.
+  clue: Give the sky space
+  explanation: Clouds fill most of the vertical sheet. This is an observation about the image, not a claim about Sargent’s intentions.
+# ── Sketch of Clouds and Sea (from Sketchbook VII) ──
+met-sketch:
+  title: An archive you can carry
+  prompts:
+    detective: Close your case by identifying the simplest tool in this final study. Build your conclusion from the evidence collected.
+    collector: Complete your imaginary collection with a drawing. Identify its material before writing your final label.
+    artist: Finish with a portable drawing tool. Notice what a few lines can suggest, then imagine your own sky study.
+    messenger: Complete your imaginary guide with something your friend could try. Identify the drawing material before suggesting a sky sketch.
+  question: Which material does the Met record identify for this drawing?
+  options:
+    - Graphite
+    - Oil paint
+    - Pastel
+  answer: Graphite
+  hint: Read the medium beneath the image; notice the fine gray lines.
+  clue: A sky in a few lines
+  explanation: The medium is graphite on off-white wove paper. Your imaginary archive now includes photography, watercolor, pastel, gouache and graphite.

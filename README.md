@@ -50,7 +50,9 @@ No Supabase or server setup is needed. Repository write access and permission to
 
 ## Structure
 
-- `src/content.ts`: attributed artwork metadata, roles, questions, hints and endings.
+- `copy/`: editable YAML for artwork details, every mission question, answer, hint and clue, and each role's introduction and endings. See [copy/README.md](copy/README.md).
+- `src/content.ts`: artwork and role IDs and artwork themes. It loads the copy files through `src/copy-loader.ts`.
+- `src/met-content.ts`: Met chapter artwork IDs. It loads the exhibition details from `copy/`.
 - `src/game.ts`: pure, stage-guarded game transitions.
 - `src/persistence.ts`: compact cookie encoding and reachable-state validation.
 - `src/App.tsx`, `src/components/`: gallery and handheld UI, audio, journal and dialogs.
