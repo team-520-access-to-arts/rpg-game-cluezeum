@@ -79,6 +79,7 @@ The app is served under the base path `/rpg-game-cluezeum/`, set in `vite.config
 - **Accuracy.**
   - Artwork facts, meaning titles, dates, media, credit lines and display status, must match the linked museum record.
   - Observation questions must be answerable from visible details or from museum information the game explicitly identifies.
+  - Teach in the text itself. Explanations and introductions state the details: what the record says, what a technique is, why something matters. Never write "the museum record explains X" or "MoMA discusses Y" without giving X or Y. Players shouldn't need to leave the game to learn it. Record where each fact came from in `docs/`.
   - Interpretations are framed as the player's view, never as an artist's private intentions.
   - No invented quotes, letters or historical events.
   - The fiction is limited to roles, missions, transitions and endings, and is labelled as fiction.
