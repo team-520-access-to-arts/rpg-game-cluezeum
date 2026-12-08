@@ -111,3 +111,15 @@ export function artworksFromCopy<A extends string>(file: string, data: unknown, 
     return [id, fields as unknown as ArtworkCopy];
   })) as Record<A, ArtworkCopy>;
 }
+
+export interface ExhibitionCopy { title: string; dates: string; location: string; checked: string; note: string; source: string; objects: string }
+const exhibitionFields = ['title', 'dates', 'location', 'checked', 'note', 'source', 'objects'] as const;
+
+/** Exhibition details for a chapter: one group of fields, two of them museum links. */
+export function exhibitionFromCopy(file: string, data: unknown): ExhibitionCopy {
+  const root = asMap(file, '(top level)', data);
+  onlyKeys(file, '(top level)', root, exhibitionFields);
+  const fields = Object.fromEntries(exhibitionFields.map(key => [key, text(file, key, root[key])])) as unknown as ExhibitionCopy;
+  for (const key of ['source', 'objects'] as const) if (!/^https:\/\/\S+$/.test(fields[key])) fail(file, key, 'expected a museum link starting with https://');
+  return fields;
+}

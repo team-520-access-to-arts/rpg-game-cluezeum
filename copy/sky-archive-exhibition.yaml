@@ -1,0 +1,22 @@
+# The Sky Archive (The Met, Chasing Clouds) — exhibition details
+#
+# Edit the text here and save: the app picks up changes automatically (see copy/README.md).
+# Shown with the chapter on the home page and in the chapter's "A few things to know" dialog.
+#
+#   title     exhibition title
+#   dates     exhibition dates
+#   location  building and gallery
+#   checked   date these details were last checked against the Met website
+#   note      what this chapter is and isn't: availability caveats and visiting advice
+#   source    link to the exhibition page, starting with https://
+#   objects   link to the exhibition's object list, starting with https://
+#
+# Facts must match the Met website: see docs/met-sources.md. Update `checked` whenever you re-check them.
+
+title: Chasing Clouds
+dates: September 14, 2026–February 28, 2027
+location: The Met Fifth Avenue · Gallery 852
+checked: November 27, 2026
+note: A virtual companion to Chasing Clouds. All seven works are listed in the exhibition. Four individual collection records say “Not on view”; their physical availability is unconfirmed. Check the museum before visiting. This game is not a gallery walking route.
+source: https://www.metmuseum.org/exhibitions/chasing-clouds
+objects: https://www.metmuseum.org/exhibitions/chasing-clouds/exhibition-objects
