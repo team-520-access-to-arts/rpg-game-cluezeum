@@ -1,0 +1,284 @@
+# The Van Gogh Chapter — mission questions and clues
+#
+# Edit the text here and save: the app picks up changes automatically (see copy/README.md).
+# Layout: role → artwork → mission. Each role has its own mission for every artwork.
+#
+#   title        heading on the question screen
+#   prompt       what the player is asked to look for when they reach the artwork
+#   question     the question itself
+#   options      exactly three answers, shown in this order on the device buttons
+#   answer       the correct option, copied word for word from the options list
+#   hint         read out or shown when the player asks for help
+#   clue         short name of the clue saved to the field journal
+#   explanation  shown after a correct answer
+#
+# Keep the role and artwork keys (detective, starry, …) unchanged: the game uses them.
+
+# ── The Detective ──
+detective:
+  # The Starry Night
+  starry:
+    title: The cypress clue
+    prompt: Your first lead connects the village to the sky. Look for a shape that crosses both.
+    question: What rises tallest in the left foreground?
+    options:
+      - A church tower
+      - A dark tree
+      - A mountain peak
+    answer: A dark tree
+    hint: Start at the bottom-left and follow the dark silhouette upward.
+    clue: A bridge of shapes
+    explanation: The dark cypress reaches up across the sky. It gives your eye a path between land and stars.
+  # The Olive Trees
+  olive:
+    title: A familiar rhythm
+    prompt: Test your first lead in daylight. Look for a repeated movement in this grove.
+    question: How do the tree trunks travel upward?
+    options:
+      - They bend and twist
+      - They form perfect straight columns
+      - They are hidden completely
+    answer: They bend and twist
+    hint: Trace the central trunk with your eyes, without looking at the device.
+    clue: Movement returns
+    explanation: The trunks bend and divide. Curving shapes give you another visual link to the night sky.
+  # Portrait of Joseph Roulin
+  roulin:
+    title: The clue on the cap
+    prompt: Your case now has a face. Find a visible detail that connects the portrait to a job.
+    question: Which word is painted on the cap?
+    options:
+      - PARIS
+      - VINCENT
+      - POSTES
+    answer: POSTES
+    hint: Look along the yellow band on the blue cap. Enlarge the artwork if needed.
+    clue: A working life
+    explanation: POSTES is visible on the cap. MoMA identifies Roulin as a postal employee; this clue connects appearance and occupation.
+  # The Potato Eaters
+  potato:
+    title: Who is at the table?
+    prompt: A portrait shows one person. This print asks you to account for a whole gathering.
+    question: How many people sit around the table?
+    options:
+      - Four
+      - Five
+      - Six
+    answer: Five
+    hint: Include the figure with their back toward you.
+    clue: Five around one table
+    explanation: Five figures share the space. Your trail now includes a group, not only an individual.
+  # Portrait of Dr. Gachet
+  gachet:
+    title: The small evidence
+    prompt: Finish this portrait lead by examining the hand near the face. A small object makes the scene specific.
+    question: What is the man holding?
+    options:
+      - A pipe
+      - A flower
+      - A letter
+    answer: A pipe
+    hint: Follow the raised hand toward the mouth.
+    clue: A telling object
+    explanation: The pipe is visible near the face. A small, observable detail can anchor a larger interpretation.
+# ── The Collector ──
+collector:
+  # The Starry Night
+  starry:
+    title: Collect a contrast
+    prompt: Your first acquisition needs a visual idea. Compare the bright sky with the shapes below it.
+    question: Which pair creates a strong light-dark contrast?
+    options:
+      - Two pale clouds
+      - Two bright stars
+      - Bright stars and the dark tree
+    answer: Bright stars and the dark tree
+    hint: Compare a glowing circle in the sky with the tall shape at left.
+    clue: Light beside darkness
+    explanation: The bright stars stand out against dark forms. Contrast can become a thread through your exhibition.
+  # The Olive Trees
+  olive:
+    title: A companion in daylight
+    prompt: Imagine placing this landscape beside the night scene. Find the feature that makes a clear daytime contrast.
+    question: What large pale shape sits above the mountains?
+    options:
+      - A cloud
+      - A roof
+      - A ship
+    answer: A cloud
+    hint: Look above the blue ridge, near the upper center.
+    clue: A bright companion
+    explanation: A pale cloud occupies the upper sky. Your pairing can compare light in two different scenes.
+  # Portrait of Joseph Roulin
+  roulin:
+    title: Beyond the portrait
+    prompt: A collection can connect a person to nature through a background. Look behind Roulin.
+    question: What fills much of the green background?
+    options:
+      - A brick wall
+      - Flowers and curling stems
+      - A row of buildings
+    answer: Flowers and curling stems
+    hint: Look beside his cap and shoulders, not at his uniform.
+    clue: A portrait in bloom
+    explanation: Flowers and curling stems surround the figure. This pattern gives you a way to pair a portrait with a landscape.
+  # The Potato Eaters
+  potato:
+    title: Make room for company
+    prompt: Your collection needs a scene that draws people together. Find the center of the gathering.
+    question: What are the figures gathered around?
+    options:
+      - A doorway
+      - A tree
+      - A table
+    answer: A table
+    hint: Follow the hands inward toward the shared surface.
+    clue: A shared place
+    explanation: The table gathers the figures into one composition. Your collection can tell a story about company.
+  # Portrait of Dr. Gachet
+  gachet:
+    title: Collect a different surface
+    prompt: Compare this print with the paintings in your collection. Look at how the jacket becomes dark.
+    question: What builds the darker areas?
+    options:
+      - Many fine crossing lines
+      - Large blocks of blue paint
+      - Gold leaf
+    answer: Many fine crossing lines
+    hint: Inspect the shoulder on the left side of the image.
+    clue: A collection of marks
+    explanation: Closely spaced and crossing lines build the darker areas. The etching brings a different kind of mark to your collection.
+# ── The Artist ──
+artist:
+  # The Starry Night
+  starry:
+    title: Draw with your eyes
+    prompt: Begin your sketchbook without a pencil. Follow the movement of the paint across the middle of the sky.
+    question: Which kind of mark dominates that movement?
+    options:
+      - Straight grid lines
+      - Curving, swirling bands
+      - Perfect square tiles
+    answer: Curving, swirling bands
+    hint: Follow the large pale-blue curl across the center.
+    clue: A line can move
+    explanation: Curved bands carry the eye through the sky. Try remembering their movement rather than copying every star.
+  # The Olive Trees
+  olive:
+    title: From sky to ground
+    prompt: Look for a drawing lesson in the grove. Compare the tree shapes with a ruler-straight line.
+    question: Which description fits the central trunks?
+    options:
+      - Bent and branching
+      - Perfect rectangles
+      - Smooth circles without branches
+    answer: Bent and branching
+    hint: Follow a trunk from the ground to its first split.
+    clue: A branching gesture
+    explanation: The trunks bend and branch. A few directional marks could suggest this movement in a sketch.
+  # Portrait of Joseph Roulin
+  roulin:
+    title: Echo a curve
+    prompt: Look for a repeated gesture across the portrait. Compare the beard with the plants behind it.
+    question: What shape appears in both?
+    options:
+      - Square grids
+      - Pointed roof triangles
+      - Curves and curls
+    answer: Curves and curls
+    hint: Look at the ends of the beard, then at the stems beside the face.
+    clue: A repeated gesture
+    explanation: Curves appear in the beard and the floral background. Repetition can help separate parts of a picture feel connected.
+  # The Potato Eaters
+  potato:
+    title: Place the viewer
+    prompt: Study the figure closest to you. Their position changes how you enter this scene.
+    question: Which way does that foreground figure face?
+    options:
+      - Straight toward us
+      - Away from us
+      - Up toward the lamp
+    answer: Away from us
+    hint: Find the dark head and shoulders near the bottom center.
+    clue: A place at the table
+    explanation: The nearest figure faces away. That placement can make the viewer feel close to the gathering; that feeling is an interpretation.
+  # Portrait of Dr. Gachet
+  gachet:
+    title: Shade without color
+    prompt: Add a printmaking lesson to your sketchbook. Compare the pale face with the dark jacket.
+    question: How is the jacket made darker?
+    options:
+      - With denser lines
+      - With blue coloring
+      - By removing all marks
+    answer: With denser lines
+    hint: Look where several sets of fine lines cross on the shoulder.
+    clue: Density makes tone
+    explanation: More closely spaced lines make darker areas. You can experiment with this in your own drawing using a single pencil.
+# ── The Messenger ──
+roulin:
+  # The Starry Night
+  starry:
+    title: A postcard of a place
+    prompt: For your first imagined postcard, notice the human settlement beneath the extraordinary sky.
+    question: What lies below the sky?
+    options:
+      - A harbor of ships
+      - An empty desert
+      - A village with a church
+    answer: A village with a church
+    hint: Look along the bottom of the painting for roofs and a steeple.
+    clue: A place to belong
+    explanation: Roofs and a church are visible below the sky. Your postcard can begin with a place where people might gather.
+  # The Olive Trees
+  olive:
+    title: A quiet postcard
+    prompt: Choose a detail for a postcard of this grove. First notice whether anyone is pictured among the trees.
+    question: Are people visible in this painting?
+    options:
+      - No people are visible
+      - One person waves
+      - A crowd fills the grove
+    answer: No people are visible
+    hint: Scan the ground between the trunks from left to right.
+    clue: A moment without figures
+    explanation: No people are pictured in this landscape. Your imagined message can make space for a quiet encounter with nature.
+  # Portrait of Joseph Roulin
+  roulin:
+    title: A recognizable face
+    prompt: This imagined role is inspired by the person in this portrait. Look for the clothing a visitor could recognize.
+    question: What color are the cap and coat?
+    options:
+      - Red
+      - Blue
+      - White
+    answer: Blue
+    hint: Use the full-color artwork, not a monochrome thumbnail.
+    clue: The blue uniform
+    explanation: The cap and coat are blue. MoMA identifies Roulin as a postal employee and Van Gogh’s friend; the game’s postcard mission is invented.
+  # The Potato Eaters
+  potato:
+    title: An evening message
+    prompt: For a postcard about company, look for the object lighting the gathering.
+    question: What hangs above the table?
+    options:
+      - A basket
+      - A mirror
+      - A lamp
+    answer: A lamp
+    hint: Look above the heads near the top center.
+    clue: Light for a gathering
+    explanation: A lamp hangs above the group. Let that visible detail guide a message about sharing a space.
+  # Portrait of Dr. Gachet
+  gachet:
+    title: A personal postcard
+    prompt: End this portrait visit with a small human gesture. Look closely at the hand and the object it holds.
+    question: Where is the pipe held?
+    options:
+      - Near the face
+      - Above the head
+      - Behind the back
+    answer: Near the face
+    hint: Follow the pipe stem from the hand toward the mouth.
+    clue: Attention to a gesture
+    explanation: The pipe is held near the face. A postcard can remember a small gesture without pretending to know the sitter’s thoughts.
