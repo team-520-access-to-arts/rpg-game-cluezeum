@@ -33,7 +33,7 @@ met-dawn:
   answer: At the upper right
   hint: Look along the top edge of the sheet, toward the right.
   clue: A sky with a timestamp
-  explanation: The note is at upper right. The museum record explains its date, time and wind direction; those details give your imaginary archive a documented starting point.
+  explanation: "The note is at upper right. It records December 1, 1828, at 8:30 a.m., with the wind from the southwest. In England in December the sun sets long before 8:30 p.m., so the time shows this is a sunrise. Your archive starts with a sky pinned to an exact moment."
 # ── Sunset ──
 met-sunset:
   title: Light in contrast
@@ -50,7 +50,7 @@ met-sunset:
   answer: Yellow and orange
   hint: Compare the warm bands near the horizon with the cooler clouds above.
   clue: Warm light, cool clouds
-  explanation: Yellow and orange light contrasts with blue-gray clouds. This visible contrast also appears in the journal observations discussed by The Met.
+  explanation: "Yellow and orange light glows between blue-gray clouds. Delacroix wrote in his journal about this very contrast. Warm and cool colors placed side by side each look stronger, an effect painters use to make light seem to glow."
 # ── [Cloud Study, Paris] ──
 met-paris:
   title: A sky above a city
@@ -67,7 +67,7 @@ met-paris:
   answer: Rooftops and a dome
   hint: Look below the clouds at the dark skyline.
   clue: A skyline gives scale
-  explanation: Rooftops and a dome sit below the clouds. They give your comparison a visible reference for the expanse of sky; the Met title identifies Paris.
+  explanation: "Rooftops and a dome sit below the clouds and show how vast the sky is by comparison. The square brackets in the title, [Cloud Study, Paris], mean the title was given by the museum rather than by the photographer."
 # ── Mediterranean Sea - Sète ──
 met-sea:
   title: Two negatives, one view
@@ -84,7 +84,7 @@ met-sea:
   answer: At the horizon
   hint: Read the artwork introduction, then find the boundary between water and sky.
   clue: A constructed horizon
-  explanation: The Met identifies the horizon as the join between the sea and sky negatives. This is documented photographic technique, not a secret invented for the story.
+  explanation: "The two negatives meet at the horizon. Early photographic emulsions were so sensitive to blue light that the sky turned white long before the darker sea was recorded. So Le Gray made one negative for the sea and one for the sky, and printed both onto a single sheet."
 # ── Cloud Study (recto, from sketchbook) ──
 met-gouache:
   title: The page is part of the sky
@@ -101,7 +101,7 @@ met-gouache:
   answer: Blue
   hint: Look at the broad area around the faint white clouds; the material is also in the caption.
   clue: Blue paper, white marks
-  explanation: The blue support and white gouache are both visible and documented in the Met record. Your archive can compare this with a work made on white paper.
+  explanation: "The paper is blue. McEntee painted the clouds in white gouache, an opaque watercolor that covers what lies beneath, and let the blue page stand in for the sky. Compare this with Sargent’s watercolor, painted on white paper."
 # ── Clouds ──
 met-clouds:
   title: Room for the sky
@@ -118,7 +118,7 @@ met-clouds:
   answer: The sky and clouds
   hint: Compare the large upper area with the narrow land and water at the bottom.
   clue: Give the sky space
-  explanation: Clouds fill most of the vertical sheet. This is an observation about the image, not a claim about Sargent’s intentions.
+  explanation: "Clouds fill most of the sheet, which is taller than it is wide. Only a thin band of land and water sits at the bottom. A tall format leaves room for the eye to travel upward. This is an observation about the image, not a claim about Sargent’s intentions."
 # ── Sketch of Clouds and Sea (from Sketchbook VII) ──
 met-sketch:
   title: An archive you can carry
@@ -135,4 +135,4 @@ met-sketch:
   answer: Graphite
   hint: Read the medium beneath the image; notice the fine gray lines.
   clue: A sky in a few lines
-  explanation: The medium is graphite on off-white wove paper. Your imaginary archive now includes photography, watercolor, pastel, gouache and graphite.
+  explanation: "The medium is graphite (pencil) on off-white wove paper, a smooth paper with no visible ribbing. A few outlines and some diagonal shading are enough to suggest clouds, a horizon and waves. Your imaginary archive now includes photography, watercolor, pastel, gouache and graphite."
