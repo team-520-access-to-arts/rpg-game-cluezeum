@@ -16,8 +16,8 @@
 #   detail   introduction shown and read out when the player reaches the work
 #
 # Keep the artwork keys (starry, met-dawn, …) unchanged: the game and image files use them.
-# Facts must match the Met records: see docs/met-sources.md. The exhibition-wide note
-# and dates are in src/met-content.ts.
+# Facts must match the Met records: see docs/met-sources.md. Exhibition-wide details are
+# in copy/sky-archive-exhibition.yaml.
 
 met-dawn:
   title: Landscape with rising sun, December 1, 1828, 8:30 a.m.

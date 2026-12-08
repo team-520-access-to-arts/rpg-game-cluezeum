@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { artworksFromCopy, missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
+import { artworksFromCopy, exhibitionFromCopy, missionsByArtwork, missionsByRole, rolesFromCopy } from './copy-loader';
 import { missions, artworkIds, roleIds, chapterRoles, artworks, allArtworkIds } from './content';
 import { metArtworkIds } from './met-content';
 
@@ -76,5 +76,18 @@ describe('artwork copy files', () => {
   ])('report %s with the file and entry to fix', (_, entry, message) => {
     expect(() => loadArt(entry)).toThrow(/copy\/art\.yaml/);
     expect(() => loadArt(entry)).toThrow(message);
+  });
+});
+
+describe('exhibition copy file', () => {
+  const show = { title: 'T', dates: 'D', location: 'L', checked: 'C', note: 'N', source: 'https://example.org/show', objects: 'https://example.org/objects' };
+  it('loads every field', () => expect(exhibitionFromCopy('show.yaml', show)).toEqual(show));
+  it.each([
+    ['a link that is not https', { ...show, objects: 'example.org/objects' }, /"objects".*https:\/\//],
+    ['a missing note', { ...show, note: undefined }, /"note".*missing or empty/],
+    ['a misspelled field', { ...show, date: 'x' }, /unknown field "date"/],
+  ])('report %s with the file and field to fix', (_, entry, message) => {
+    expect(() => exhibitionFromCopy('show.yaml', entry)).toThrow(/copy\/show\.yaml/);
+    expect(() => exhibitionFromCopy('show.yaml', entry)).toThrow(message);
   });
 });
