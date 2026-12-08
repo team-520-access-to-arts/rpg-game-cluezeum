@@ -7,6 +7,7 @@
 #   prompt       what the player is asked to look for when they reach the artwork
 #   question     the question itself
 #   options      exactly three answers, shown in this order on the device buttons
+#                (a definition in brackets at the end is left off the button label)
 #   answer       the correct option, copied word for word from the options list
 #   hint         read out or shown when the player asks for help
 #   clue         short name of the clue saved to the field journal

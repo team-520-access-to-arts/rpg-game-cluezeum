@@ -2,7 +2,10 @@
 // Mistakes in a copy file (a missing field, a typo in a key, an answer that is not one of the
 // options) stop the app with a message that names the file and the entry to fix.
 
-export interface Mission { title: string; prompt: string; question: string; options: [string, string, string]; correct: number; hint: string; clue: string; explanation: string }
+export interface Mission { title: string; prompt: string; question: string; options: [string, string, string]; buttons: [string, string, string]; correct: number; hint: string; clue: string; explanation: string }
+
+/** Device button text for an option: a trailing "(definition)" is left off so the label stays short. */
+export const buttonLabel = (option: string) => option.replace(/\s*\([^()]*\)$/, '') || option;
 
 const sharedFields = ['title', 'question', 'options', 'answer', 'hint', 'clue', 'explanation'] as const;
 type Entry = Record<string, unknown>;
@@ -31,7 +34,7 @@ const readMission = (file: string, path: string, entry: Entry, prompt: string): 
   if (labels.lastIndexOf(answer) !== correct) fail(file, `${path}.options`, 'the correct answer appears more than once');
   return {
     title: text(file, `${path}.title`, entry.title), prompt, question: text(file, `${path}.question`, entry.question),
-    options: labels, correct, hint: text(file, `${path}.hint`, entry.hint), clue: text(file, `${path}.clue`, entry.clue),
+    options: labels, buttons: labels.map(buttonLabel) as [string, string, string], correct, hint: text(file, `${path}.hint`, entry.hint), clue: text(file, `${path}.clue`, entry.clue),
     explanation: text(file, `${path}.explanation`, entry.explanation),
   };
 };
