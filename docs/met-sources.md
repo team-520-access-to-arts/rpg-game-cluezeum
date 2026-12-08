@@ -35,3 +35,12 @@ Only the imaginary archive, player's role, mission transitions and endings are f
 ## Route logic
 
 Gandy begins every route with a dated observation. Players choose Delacroix or Marville first, then see the other: color versus a photographed city sky. Both lead to Le Gray's documented photographic construction. Players then choose McEntee or Sargent first, then see the other: colored support versus a sky-filled composition. Richards closes every route with a portable graphite study. All routes visit all seven once. The two choices weight the image-making or observation ending, with the later choice breaking ties. Each of four perspectives has its own mission framing and two conclusions.
+
+## December 8, 2026 text update
+
+Introductions and explanations now state the facts above directly instead of saying "The Met identifies" or "the museum record explains". metmuseum.org rate-limited automated requests on this date, so no new essay text was added. Other new details come from:
+
+- The [Met Collection API](https://collectionapi.metmuseum.org/public/collection/v1/objects/370637) records for all seven objects: artist life dates (Gandy 1771–1843, Delacroix 1798–1863, Marville 1813–1879, Le Gray 1820–1884, McEntee 1828–1891, Sargent 1856–1925, Richards 1833–1905) and sheet sizes (Gandy about 4 × 7 in., Sargent 14 × 9 15/16 in.).
+- Standard definitions of techniques: pastel, albumen silver print, gouache, wove paper, and the blue sensitivity of early photographic emulsions.
+- The cataloguing convention that square brackets mark a title supplied by the museum.
+- Well-documented biography: Gandy was an architect as well as an artist, and McEntee was a landscape painter.

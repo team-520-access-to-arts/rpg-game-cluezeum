@@ -13,6 +13,7 @@ paths:
 - Quote a value with double quotes if it contains `: ` or starts with `"`, `'`, `#`, `-`, `[` or `{`. Curly quotes and apostrophes need no quoting.
 - Artwork facts (title, date, medium, credit, status, source) must match the museum record linked in `source`. Introductions paraphrase the record. Don't add facts the record doesn't support.
 - Questions must be answerable from the image or from museum information the game names. Frame interpretations as the player's.
+- State details instead of pointing to sources. Replace "The Met identifies X" or "MoMA discusses Y" with X or Y itself, and explain technical terms in a few words. Use only facts from the museum record, standard technique definitions or well-documented history, and log new facts in `docs/asset-sources.md` or `docs/met-sources.md`.
 - Don't change `rights` text without checking `ACKNOWLEDGEMENTS.md` and the museum's terms.
 - Moving the correct answer to a different option position breaks saves in progress. Say so in the commit or PR.
 - If you change a string listed under "Copy strings the browser tests assert" in `AGENTS.md`, update the test in `tests/` too.
