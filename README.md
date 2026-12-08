@@ -74,9 +74,12 @@ If Playwright's bundled Chromium is unavailable and Google Chrome is already ins
 
 ## License and image rights
 
-Cluezeum is a non-commercial educational project. Its code and original writing are released under the [MIT License](LICENSE).
+Cluezeum is a non-commercial educational project, and it is licensed in two parts:
 
-The artwork images in `public/art/` are **not** covered by that license:
+- **Code:** [MIT License](LICENSE). This covers everything outside `copy/` and `public/art/`.
+- **Game writing:** [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](copy/LICENSE). This covers the original text in `copy/`: missions, clues, role introductions, endings and artwork introductions. Credit it as "Cluezeum game writing by Team 520 Access to Arts, CC BY-NC 4.0". Facts, titles and credit lines taken from museum records belong to no one and are not claimed.
+
+The artwork images in `public/art/` are **not** covered by either license:
 
 - **The Met (Sky Archive):** public domain images released under the Met's Open Access policy (CC0).
 - **MoMA (Van Gogh Chapter):** the works are public domain, but the images are MoMA reproductions. This project uses them for non-commercial education with credit. Other uses need MoMA's permission.

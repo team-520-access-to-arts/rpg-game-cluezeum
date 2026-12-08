@@ -2,7 +2,7 @@
   "name": "cluezeum",
   "private": true,
   "version": "1.0.0",
-  "license": "MIT",
+  "license": "(MIT AND CC-BY-NC-4.0)",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",

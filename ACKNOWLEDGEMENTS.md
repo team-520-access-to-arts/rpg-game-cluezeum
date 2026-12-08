@@ -2,7 +2,7 @@
 
 Cluezeum is an independent, non-commercial educational project. It is not affiliated with or endorsed by The Museum of Modern Art or The Metropolitan Museum of Art.
 
-The [MIT License](LICENSE) covers this project's code and original writing: the game, its stories, missions and endings. **It does not cover the artwork images in `public/art/`.** The rights below apply to them instead. If you reuse this project, check the rights for each image yourself.
+This project's code is under the [MIT License](LICENSE). Its original game writing in `copy/` is under [CC BY-NC 4.0](copy/LICENSE). **Neither license covers the artwork images in `public/art/`.** The rights below apply to them instead. If you reuse this project, check the rights for each image yourself.
 
 ## The Van Gogh Chapter: The Museum of Modern Art, New York
 
